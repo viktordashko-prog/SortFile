@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "TestFileGenerator": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
